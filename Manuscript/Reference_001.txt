@@ -1,0 +1,59 @@
+﻿1.	Chromium single cell gene expression (10x Genomics, 2020).
+2.	Visium spatial gene expression (10x Genomics, 2020).
+3.	Lin, J., Divergence measures based on the Shannon entropy. IEEE Transactions on Information theory, 1991. 37(1): p. 145-151.
+4.	Hyndman, R.J. and A.B. Koehler, Another look at measures of forecast accuracy. International Journal of Forecasting, 2006. 22(4): p. 679-688.
+5.	Tang, F., et al., mRNA-Seq whole-transcriptome analysis of a single cell. Nat Methods, 2009. 6(5): p. 377-82.
+6.	Consortium, E.P., An integrated encyclopedia of DNA elements in the human genome. Nature, 2012. 489(7414): p. 57-74.
+7.	Gong, T. and J.D. Szustakowski, DeconRNASeq: a statistical framework for deconvolution of heterogeneous tissue samples based on mRNA-Seq data. Bioinformatics, 2013. 29(8): p. 1083-5.
+8.	Martens, J.H. and H.G. Stunnenberg, BLUEPRINT: mapping human blood cell epigenomes. Haematologica, 2013. 98(10): p. 1487-9.
+9.	Newman, A.M., et al., Robust enumeration of cell subsets from tissue expression profiles. Nat Methods, 2015. 12(5): p. 453-7.
+10.	Stahl, P.L., et al., Visualization and analysis of gene expression in tissue sections by spatial transcriptomics. Science, 2016. 353(6294): p. 78-82.
+11.	Haque, A., et al., A practical guide to single-cell RNA-sequencing for biomedical research and clinical applications. Genome Med, 2017. 9(1): p. 75.
+12.	Zheng, G.X., et al., Massively parallel digital transcriptional profiling of single cells. Nat Commun, 2017. 8: p. 14049.
+13.	Avila Cobos, F., et al., Computational deconvolution of transcriptomics data from mixed cell populations. Bioinformatics, 2018. 34(11): p. 1969-1979.
+14.	Hwang, B., J.H. Lee, and D. Bang, Single-cell RNA sequencing technologies and bioinformatics pipelines. Exp Mol Med, 2018. 50(8): p. 1-14.
+15.	Moffitt, J.R., et al., Molecular, spatial, and functional single-cell profiling of the hypothalamic preoptic region. Science, 2018. 362(6416).
+16.	Svensson, V., R. Vento-Tormo, and S.A. Teichmann, Exponential scaling of single-cell RNA-seq in the past decade. Nat Protoc, 2018. 13(4): p. 599-604.
+17.	Aran, D., et al., Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage. Nat Immunol, 2019. 20(2): p. 163-172.
+18.	Du, R., V. Carey, and S.T. Weiss, deconvSeq: deconvolution of cell mixture distribution in sequencing data. Bioinformatics, 2019. 35(24): p. 5095-5102.
+19.	Eng, C.L., et al., Transcriptome-scale super-resolved imaging in tissues by RNA seqFISH. Nature, 2019. 568(7751): p. 235-239.
+20.	Hafemeister, C. and R. Satija, Normalization and variance stabilization of single-cell RNA-seq data using regularized negative binomial regression. Genome Biol, 2019. 20(1): p. 296.
+21.	Rodriques, S.G., et al., Slide-seq: A scalable technology for measuring genome-wide expression at high spatial resolution. Science, 2019. 363(6434): p. 1463-1467.
+22.	Stuart, T., et al., Comprehensive Integration of Single-Cell Data. Cell, 2019. 177(7): p. 1888-1902 e21.
+23.	Vickovic, S., et al., High-definition spatial transcriptomics for in situ tissue profiling. Nat Methods, 2019. 16(10): p. 987-990.
+24.	Wang, X., et al., Bulk tissue cell type deconvolution with multi-subject single-cell expression reference. Nat Commun, 2019. 10(1): p. 380.
+25.	Andersson, A., et al., Single-cell and spatial transcriptomics enables probabilistic inference of cell type topography. Commun Biol, 2020. 3(1): p. 565.
+26.	Avila Cobos, F., et al., Benchmarking of cell type deconvolution pipelines for transcriptomics data. Nat Commun, 2020. 11(1): p. 5650.
+27.	Bergenstrahle, J., L. Larsson, and J. Lundeberg, Seamless integration of image and molecular analysis for spatial transcriptomics workflows. BMC Genomics, 2020. 21(1): p. 482.
+28.	Merritt, C.R., et al., Multiplex digital spatial profiling of proteins and RNA in fixed tissue. Nat Biotechnol, 2020. 38(5): p. 586-599.
+29.	Moncada, R., et al., Integrating microarray-based spatial transcriptomics and single-cell RNA-seq reveals tissue architecture in pancreatic ductal adenocarcinomas. Nat Biotechnol, 2020. 38(3): p. 333-342.
+30.	Method of the Year 2020: spatially resolved transcriptomics. Nat Methods, 2021. 18(1): p. 1.
+31.	Andrade Barbosa, B., et al., Bayesian log-normal deconvolution for enhanced in silico microdissection of bulk gene expression data. Nat Commun, 2021. 12(1): p. 6106.
+32.	Biancalani, T., et al., Deep learning and alignment of spatially resolved single-cell transcriptomes with Tangram. Nat Methods, 2021. 18(11): p. 1352-1362.
+33.	Cable, D.M., et al., Robust decomposition of cell type mixtures in spatial transcriptomics. Nat Biotechnol, 2021.
+34.	Dong, M., et al., SCDC: bulk gene expression deconvolution by multiple single-cell RNA sequencing references. Brief Bioinform, 2021. 22(1): p. 416-427.
+35.	Dong, R. and G.C. Yuan, SpatialDWLS: accurate deconvolution of spatial transcriptomic data. Genome Biol, 2021. 22(1): p. 145.
+36.	Dries, R., et al., Advances in spatial transcriptomic data analysis. Genome Res, 2021. 31(10): p. 1706-1718.
+37.	Elosua-Bayes, M., et al., SPOTlight: seeded NMF regression to deconvolute spatial transcriptomics spots with single-cell transcriptomes. Nucleic Acids Res, 2021. 49(9): p. e50.
+38.	Hao, Y., et al., Integrated analysis of multimodal single-cell data. Cell, 2021. 184(13): p. 3573-3587 e29.
+39.	Lohoff, T., et al., Integration of spatial and single-cell transcriptomic data elucidates mouse organogenesis. Nat Biotechnol, 2021.
+40.	Longo, S.K., et al., Integrating single-cell and spatial transcriptomics to elucidate intercellular tissue dynamics. Nat Rev Genet, 2021.
+41.	Marx, V., Method of the Year: spatially resolved transcriptomics. Nat Methods, 2021. 18(1): p. 9-14.
+42.	Maynard, K.R., et al., Transcriptome-scale spatial gene expression in the human dorsolateral prefrontal cortex. Nat Neurosci, 2021. 24(3): p. 425-436.
+43.	Rao, A., et al., Exploring tissue architecture using spatial transcriptomics. Nature, 2021. 596(7871): p. 211-220.
+44.	Song, Q. and J. Su, DSTG: deconvoluting spatial transcriptomics data through graph-based artificial intelligence. Brief Bioinform, 2021. 22(5).
+45.	Stickels, R.R., et al., Highly sensitive spatial transcriptomics at near-cellular resolution with Slide-seqV2. Nat Biotechnol, 2021. 39(3): p. 313-319.
+46.	Chen, J., et al., A comprehensive comparison on cell-type composition inference for spatial transcriptomics data. Brief Bioinform, 2022. 23(4).
+47.	Choudhary, S. and R. Satija, Comparison and evaluation of statistical error models for scRNA-seq. Genome Biol, 2022. 23(1): p. 27.
+48.	Gayoso, A., et al., A Python library for probabilistic analysis of single-cell omics data. Nat Biotechnol, 2022. 40(2): p. 163-166.
+49.	Jeffrey R. Moffitt, E.L., and Holger Heyn, The emerging landscape of spatial profiling technologies. Nature review genetics, 2022.
+50.	Kleshchevnikov, V., et al., Cell2location maps fine-grained cell types in spatial transcriptomics. Nat Biotechnol, 2022.
+51.	Li, B., et al., Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution. Nat Methods, 2022. 19(6): p. 662-670.
+52.	Lopez, R., et al., DestVI identifies continuums of cell types in spatial transcriptomics data. Nat Biotechnol, 2022.
+53.	Ma, Y. and X. Zhou, Spatially informed cell-type deconvolution for spatial transcriptomics. Nat Biotechnol, 2022.
+54.	Miller, B.F., et al., Reference-free cell type deconvolution of multi-cellular pixel-resolution spatially resolved transcriptomics data. Nat Commun, 2022. 13(1): p. 2339.
+55.	Moses, L. and L. Pachter, Museum of spatial transcriptomics. Nat Methods, 2022. 19(5): p. 534-546.
+56.	Sun, D., et al., STRIDE: accurately decomposing and integrating spatial transcriptomics using single-cell RNA sequencing. Nucleic Acids Res, 2022. 50(7): p. e42.
+57.	Williams, C.G., et al., An introduction to spatial transcriptomics for biomedical research. Genome Med, 2022. 14(1): p. 68.
+58.	Xia, K., et al., The single-cell stereo-seq reveals region-specific cell subtypes and transcriptome profiling in Arabidopsis leaves. Dev Cell, 2022. 57(10): p. 1299-1310 e4.
+59.	Zeng, Z., et al., Statistical and machine learning methods for spatially resolved transcriptomics data analysis. Genome Biol, 2022. 23(1): p. 83.
