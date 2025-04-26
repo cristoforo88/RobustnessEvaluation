@@ -1,0 +1,128 @@
+
+
+## R specific
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+
+# User-specific files
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+/.Rproj.user/*
+
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+.DS_Store
+# .RProfile
+
+
+# Various types #
+#*.txt  
+*.rtf
+!github.txt
+
+*.pdf
+
+# Images
+*.tiff
+*.png
+*.jpg
+*.gif
+*.svg
+
+# Microsoft office #
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+
+# Compiled source #
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Packages #
+# it's better to unpack these files and commit the raw source
+# git has its own built in compression methods
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Logs and databases #
+*.log
+*.sql
+*.sqlite
+
+# Video #
+*.wmv
+*.mpg
+*.mpeg
+*.mp4
+*.mov
+*.flv
+*.avi
+*.ogv
+*.ogg
+*.webm
+
+# Audio #
+*.wav
+*.mp3
+*.wma
+*.flac
+
+
+
+# Exclude directories
+/Data/*
+
+/1_Generate_sc_ref_data/Results/*
+/2_Simulating_ST_data/Results/*
+/3_ST_methods/Results/*
+/3_ST_methods/Code/scripts_for_surfcloud/*
+/4_Analysis_results/Results/*
+/5_Post_analysis_work/Results/*
+
+/1_Generate_sc_ref_data/Code/logs/*
+/2_Simulating_ST_data/Code/logs/*
+/3_ST_methods/Code/logs/*
+/4_Analysis_results/Code/logs/*
+/5_Post_analysis_work/Code/logs/*
+
+
+/renv/library/*
+/renv/staging/*
+
+
+
+# Exclude specific files
+github.txt
+renv_library_paths.txt
+Processing.Rproj
+
+/renv/.gitignore
